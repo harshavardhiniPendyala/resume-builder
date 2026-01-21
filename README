@@ -1,0 +1,71 @@
+# AI Resume & Portfolio Builder
+
+## Project Description
+AI Resume & Portfolio Builder is a Python-based web application developed using the Streamlit framework. The system helps students and fresh graduates generate professional resumes by entering academic, technical, and training details. The application automatically structures the information into a well-formatted resume and allows users to download it as a Word document.
+
+---
+
+## Objectives
+- To simplify the resume creation process for students and fresh graduates
+- To generate structured and professional resumes automatically
+- To reduce time and effort required for manual resume preparation
+- To provide a user-friendly interface for resume generation
+
+---
+
+## Technologies Used
+- Python
+- Streamlit
+- python-docx
+- VS Code
+
+---
+
+## System Features
+- User-friendly web interface
+- Dynamic resume generation based on user input
+- Resume sections include:
+  - Career Objective
+  - Education Details
+  - Technical Skills
+  - Skills (Soft Skills)
+  - Academic Projects
+  - Internship / Training
+- Download resume in DOCX (Word) format
+
+---
+
+## Project Structure
+AI_Resume_Builder/
+├── app.py
+├── requirements.txt
+└── README.md
+
+---
+
+## How to Run the Project
+1. Install Python on your system
+2. Install required libraries using:
+   pip install -r requirements.txt
+3. Navigate to the project folder
+4. Run the application using:
+   streamlit run app.py
+5. Open the provided Local URL in a web browser
+
+---
+
+## Output
+The application generates a professional resume based on user input and allows the user to download it in Word (.docx) format.
+
+---
+
+## Conclusion
+The AI Resume & Portfolio Builder provides an efficient and easy solution for students to create professional resumes. It demonstrates the practical application of Python and web technologies, making it suitable for academic project submissions.
+
+---
+
+## Future Enhancements
+- PDF resume generation
+- Cloud deployment
+- Job-specific resume customization
+- Portfolio website generation
